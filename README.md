@@ -1,4 +1,4 @@
-# Terraform lab
+# Kubernetes lab
 
 ## Introduction
 
